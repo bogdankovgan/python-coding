@@ -1,0 +1,61 @@
+# One hostname or IP per line (comments and blank lines ignored).
+# Copy to hosts.txt if you prefer a static list; on SLURM you can instead run
+#   ./check_ssh.sh              # all nodes from sinfo
+#   ./check_ssh.sh -p gpu       # one partition
+#   ./check_ssh.sh -w 'gpu-[01-50]'   # explicit nodelist
+# Same modes: python check_ssh.py [-- same flags]
+
+gpu-a100-01.ib.cluster.example
+gpu-a100-02.ib.cluster.example
+gpu-h100-01.ib.cluster.example
+gpu-h100-02.ib.cluster.example
+node001
+node002
+node003
+node004
+node005
+node006
+node007
+node008
+node009
+node010
+node011
+node012
+node013
+node014
+node015
+node016
+node017
+node018
+node019
+node020
+node021
+node022
+node023
+node024
+node025
+node026
+node027
+node028
+node029
+node030
+node031
+node032
+node033
+node034
+node035
+node036
+node037
+node038
+node039
+node040
+node041
+node042
+node043
+node044
+node045
+node046
+node047
+node048
+node049
+node050
